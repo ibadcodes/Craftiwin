@@ -1,41 +1,54 @@
-# Craftiwin
-Explore New Features on Your PC, Because You Have CraftiWin.
 # CraftiWin
-### Discover New Possibilities on Your PC.
+### Discover New Features on Your PC, Because You Have CraftiWin.
 
-Welcome to **CraftiWin** — a Windows customization and productivity application designed to make your PC experience more personal, useful, and enjoyable.
+Welcome to **CraftiWin** — an independent Windows customization and productivity project developed by **ibadcodes**.
 
-CraftiWin brings together creative desktop tools, customization options, and practical utilities in one application.
+CraftiWin brings creative ideas, desktop customization, and useful PC utilities together in one application.
 
-## 🎯 Why Was CraftiWin Created?
+## 🎯 Why CraftiWin?
 
-CraftiWin was created with one goal: to bring fresh ideas and useful experiences to Windows users.
+CraftiWin was created with one goal: to bring new possibilities to the Windows experience.
 
-I wanted to build something that goes beyond ordinary customization tools — an application where users can explore new possibilities, personalize their desktop, and discover useful features without needing multiple separate applications.
+The idea was to build something different — an application where users can personalize their PC, explore useful tools, and discover features in one place.
 
-CraftiWin is an independent project built with creativity, experimentation, and a passion for Windows.
+CraftiWin is independently developed by **ibadcodes**, with a little help from AI to make the application more professional, useful, and user-friendly.
 
-## ✨ Features
+## 👀 A First Look at CraftiWin
 
-Explore some of the features available in CraftiWin:
+Here is a small preview of CraftiWin's Home screen.
 
-- **Quick Ring** – A convenient desktop and file interaction menu.
-- **PC Automation** – Create shortcuts to automate access to your favorite apps and files.
-- **Desktop Widgets** – Personalize your desktop with clock and other widgets.
+![CraftiWin Home Screen](assets/craftiwin-home.png)
+
+This is just the beginning. CraftiWin has much more waiting to be discovered.
+
+**And remember... this is only the Home screen. 😉**
+
+## ✨ Explore CraftiWin
+<img width="1366" height="719" alt="image" src="https://github.com/user-attachments/assets/7ab4c996-9efc-422e-9aa8-e0098035e66e" />
+### A First Look at CraftiWin
+
+This is just the beginning. CraftiWin has much more waiting to be discovered. Explore the application and uncover features designed to make your Windows experience different.
+
+**And remember... this is only the home screen. 😉**
+Some of the features waiting to be explored:
+
+- **Quick Ring** – A convenient interaction menu.
+- **PC Automation** – Create shortcuts for accessing your favorite apps and files.
+- **Desktop Widgets** – Personalize your desktop with widgets.
 - **File Guardian** – Keep private files inside a profile you create.
 - **Obsidian Studio** – Explore creative customization tools.
-- **Nexus Lab** – Discover additional utilities and experimental features.
+- **Nexus Lab** – Discover additional utilities and features.
 
 ## 💻 System Compatibility
 
 - Windows 10
 - Windows 11
 
-Some features may behave differently depending on your Windows version and system configuration.
+Feature availability may depend on your Windows version and system configuration.
 
 ## 🚀 Download CraftiWin
 
-Get the latest release from GitHub:
+Get the latest available release:
 
 **CraftiWin v1.0.0**
 
@@ -48,17 +61,21 @@ Get the latest release from GitHub:
 
 Enjoying CraftiWin?
 
-Your feedback helps improve the project and inspires future updates.
+- Give this repository a ⭐ Star.
+- Share your experience.
+- Report bugs or suggest improvements through GitHub Issues.
 
-If you like CraftiWin, consider starring this repository ⭐ and sharing your experience.
+Your feedback helps make CraftiWin better.
 
-You can also report bugs or suggest improvements through GitHub Issues.
+## 🤖 Source Code
+
+CraftiWin is an independent project. If you are interested in viewing the source code, feel free to contact me. I may publish the CraftiWin source code in a future update.
 
 ## 🛠️ Built With
 
--purely Python programming language
+- Python
 - Windows technologies
-- Custom application development
+- AI-assisted development
 
 ## 📌 Important Note
 
@@ -68,7 +85,7 @@ CraftiWin is an independent project. If you are interested in viewing the source
 
 CraftiWin is independently developed by **ibadcodes**, with a little help from AI to make the application more professional, useful, and user-friendly.
 
-This project represents a journey of learning, creativity, problem-solving, and building something useful for Windows users.
+Built with creativity, experimentation, learning, and a passion for creating useful Windows experiences.
 
 **Thank you for exploring CraftiWin!**
 
@@ -88,4 +105,4 @@ cd /d "%USERPROFILE%"
 Set-Location $HOME
 ```
 
-These commands automatically detect the current Windows user's profile directory, so no username needs to be entered manually.
+Both commands automatically detect the current Windows user's profile directory.
